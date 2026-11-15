@@ -1,0 +1,35 @@
+{
+  "raw_source_file": "C:\\Users\\Asus\\OneDrive\\Desktop\\AI-Though-Firewall\\data\\raw\\sms_spam\\SMSSpamCollection",
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "random_seed": 42,
+  "split_sizes": {
+    "train": 3901,
+    "val": 836,
+    "test": 837
+  },
+  "class_distributions": {
+    "train": {
+      "ham": 3378,
+      "spam": 523
+    },
+    "val": {
+      "ham": 724,
+      "spam": 112
+    },
+    "test": {
+      "ham": 725,
+      "spam": 112
+    }
+  },
+  "vocabulary_metadata": {
+    "vocab_size": 3400,
+    "min_freq": 2,
+    "max_len": 65,
+    "total_tokens_seen": 66615,
+    "unique_raw_tokens": 7224
+  }
+}

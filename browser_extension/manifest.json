@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AI Thought Firewall Extension",
+  "version": "2.0",
+  "description": "Real-time AI Shield against phishing, social engineering, scam ads, and manipulative text on ANY website.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

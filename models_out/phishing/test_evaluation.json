@@ -1,0 +1,18 @@
+{
+  "checkpoint_evaluated": "C:\\Users\\Asus\\OneDrive\\Desktop\\AI-Though-Firewall\\models_out\\phishing\\best_model.pt",
+  "best_epoch": 1,
+  "test_sample_count": 23176,
+  "metrics": {
+    "loss": 0.07645632338433336,
+    "accuracy": 0.9727304107697619,
+    "precision": 0.970042194092827,
+    "recall": 0.97646958885491,
+    "f1": 0.973245279823893
+  },
+  "confusion_matrix": {
+    "tn": 11049,
+    "fp": 355,
+    "fn": 277,
+    "tp": 11495
+  }
+}

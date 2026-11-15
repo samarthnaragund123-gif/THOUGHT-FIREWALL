@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,val_accuracy,val_precision,val_recall,val_f1,epoch_time_sec
+1,0.1627,0.074,97.35,97.21,97.59,97.4,1594.5

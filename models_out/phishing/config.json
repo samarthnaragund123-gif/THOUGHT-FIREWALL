@@ -1,0 +1,25 @@
+{
+  "architecture": "PhishingLSTMClassifier",
+  "vocab_size": 10000,
+  "embed_dim": 128,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "max_len": 256,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "batch_size": 64,
+  "epochs_trained": 6,
+  "best_epoch": 6,
+  "best_val_f1": 0.9865760407816482,
+  "best_val_accuracy": 0.9863652053848809,
+  "best_val_precision": 0.986743711760707,
+  "best_val_recall": 0.9864084267753993,
+  "best_val_loss": 0.044387219168757264,
+  "random_seed": 42,
+  "split_sizes": {
+    "train": 108151,
+    "val": 23176,
+    "test": 23176
+  }
+}

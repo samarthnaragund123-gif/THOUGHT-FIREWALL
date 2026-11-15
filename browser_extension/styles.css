@@ -1,0 +1,370 @@
+/* AI Thought Firewall - Universal Injected Styles (Works on ANY Live Website) */
+
+/* 1. Floating Highlight Button */
+#ai-firewall-highlight-btn {
+    position: absolute;
+    z-index: 2147483645;
+    background: linear-gradient(135deg, #00e5ff, #06b6d4);
+    color: #05050a;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 229, 255, 0.5), 0 0 1px rgba(0,0,0,0.5);
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    animation: aifwPopIn 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#ai-firewall-highlight-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 20px rgba(0, 229, 255, 0.7);
+}
+
+/* 2. Floating Cyberpunk Scan Result Modal */
+#ai-firewall-modal {
+    position: absolute;
+    z-index: 2147483647;
+    width: 360px;
+    max-width: 90vw;
+    background: #0a0a12;
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    border-radius: 14px;
+    padding: 16px;
+    color: #e2e8f0;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.85), 0 0 20px rgba(0, 229, 255, 0.15);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    animation: aifwSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    box-sizing: border-box;
+    line-height: 1.4;
+}
+
+#ai-firewall-modal * {
+    box-sizing: border-box;
+}
+
+.aifw-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+.aifw-header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aifw-title {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #00e5ff;
+    text-transform: uppercase;
+}
+
+.aifw-close-btn {
+    background: none;
+    border: none;
+    color: #64748b;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 6px;
+    transition: color 0.15s, background 0.15s;
+}
+
+.aifw-close-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.aifw-verdict-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.aifw-verdict-status {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.aifw-verdict-sub {
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+.aifw-score-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 900;
+    font-size: 14px;
+    font-family: monospace;
+}
+
+.aifw-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.aifw-summary-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.aifw-summary-text {
+    margin: 0;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.aifw-flags-section {
+    margin-bottom: 14px;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+.aifw-flag-item {
+    background: rgba(255, 0, 60, 0.08);
+    border: 1px solid rgba(255, 0, 60, 0.2);
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.aifw-flag-safe {
+    background: rgba(0, 255, 162, 0.08);
+    border-color: rgba(0, 255, 162, 0.2);
+    color: #00ffa2;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.aifw-flag-title {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #ff003c;
+    margin-bottom: 2px;
+}
+
+.aifw-flag-desc {
+    display: block;
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+.aifw-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.aifw-deep-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #00e5ff, #06b6d4);
+    color: #05050a;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.aifw-deep-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 229, 255, 0.3);
+}
+
+/* 3. Floating Quick-Action Badge (Bottom-Right) */
+#ai-firewall-fab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2147483640;
+    background: #0a0a14;
+    border: 1px solid rgba(0, 255, 162, 0.4);
+    color: #e2e8f0;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6), 0 0 10px rgba(0, 255, 162, 0.2);
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+#ai-firewall-fab:hover {
+    transform: translateY(-2px);
+    border-color: #00ffa2;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 255, 162, 0.4);
+}
+
+/* 4. Scanning Toast */
+#aifw-scanning-toast {
+    position: absolute;
+    z-index: 2147483646;
+    background: #0a0a14;
+    border: 1px solid rgba(0, 229, 255, 0.4);
+    color: #00e5ff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.aifw-spinner {
+    width: 12px;
+    height: 12px;
+    border: 2px solid #00e5ff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: aifwSpin 0.8s linear infinite;
+}
+
+/* 5. Existing Dummy Site Card Styles */
+.ext-btn-container {
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ext-analyze-btn {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+    transition: transform 0.15s;
+}
+
+.ext-analyze-btn:hover {
+    transform: translateY(-1px);
+}
+
+.ext-overlay {
+    background-color: #0f172a;
+    border: 1px solid #8b5cf6;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 12px;
+    color: #f8fafc;
+}
+
+.ext-overlay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.ext-overlay-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #a78bfa;
+}
+
+.ext-score {
+    padding: 3px 8px;
+    border-radius: 14px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.ext-summary {
+    background-color: rgba(139, 92, 246, 0.1);
+    padding: 10px;
+    border-radius: 6px;
+    border-left: 3px solid #8b5cf6;
+    margin-bottom: 12px;
+}
+
+.ext-summary p {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+}
+
+.ext-flags-container h4 {
+    margin: 0 0 8px 0;
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.ext-flag {
+    background-color: rgba(0,0,0,0.25);
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.ext-flag strong {
+    color: #ef4444;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.ext-flag p {
+    margin: 0;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.ext-flag.safe strong {
+    color: #10b981;
+}
+
+@keyframes aifwPopIn {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes aifwSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes aifwSpin {
+    to { transform: rotate(360deg); }
+}

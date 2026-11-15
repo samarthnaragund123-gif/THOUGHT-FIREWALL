@@ -1,0 +1,28 @@
+# Python & Environments
+env/
+venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+backend_startup.log
+backend_error.log
+phishing_train_out.txt
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend dependencies
+node_modules/
+dist/
+.vite/
+
+# Backend runtime cache
+backend/cache/
+
+# Large Datasets (exceeds GitHub size limits)
+data/raw/
+data/processed/phishing/*.csv

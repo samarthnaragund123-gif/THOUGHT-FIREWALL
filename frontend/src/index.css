@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-blue: #00e5ff;
+  --color-cyber-cyan: #06b6d4;
+  --color-cyber-purple: #b000ff;
+  --color-cyber-warning: #ff8c00;
+  --color-cyber-danger: #ff003c;
+  --color-cyber-success: #00ffa2;
+  --color-surface: rgba(10, 10, 15, 0.6);
+  --color-surface-hover: rgba(20, 20, 30, 0.8);
+  
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-scan: scan 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-pulse-glow: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    /* Abyssal dark premium background */
+    @apply bg-[#05050A] text-slate-200;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    overflow-x: hidden;
+    
+    /* Subtle radial gradient to give depth to the dark background */
+    background-image: radial-gradient(circle at 50% -20%, rgba(0, 229, 255, 0.05), rgba(5, 5, 10, 1) 70%);
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-[#0f0f15]/50 backdrop-blur-xl border border-white/5 shadow-2xl;
+    /* Optional: very subtle noise overlay for premium feel */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.01), rgba(255, 255, 255, 0));
+  }
+  .glass-panel:hover {
+    @apply border-white/10 bg-[#151520]/60;
+  }
+  .neon-text {
+    text-shadow: 0 0 10px var(--color-cyber-blue), 0 0 20px var(--color-cyber-blue);
+  }
+  .neon-border {
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.3) inset, 0 0 15px rgba(0, 229, 255, 0.3);
+    border-color: rgba(0, 229, 255, 0.5);
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  50% { opacity: 0.8; filter: brightness(1.2); }
+}
